@@ -12,7 +12,6 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-
     {
       "@type": "WebSite",
       "@id": "https://machiya-fusso.github.io/#website",
@@ -24,7 +23,6 @@
         "@id": "https://machiya-fusso.github.io/#organization"
       }
     },
-
     {
       "@type": "Organization",
       "@id": "https://machiya-fusso.github.io/#organization",
@@ -48,9 +46,17 @@
       "sameAs": [
         "https://www.instagram.com/fusso.machiya/",
         "https://www.facebook.com/fusso.machiya"
+      ],
+      "email": "machiya-co@ark.ocn.ne.jp",
+      "foundingDate": "1990-02",
+      "knowsAbout": [
+        "フッ素コーティング",
+        "フッ素加工",
+        "フッ素再加工",
+        "表面処理加工",
+        "粉体塗装"
       ]
     },
-
     {
       "@type": "LocalBusiness",
       "@id": "https://machiya-fusso.github.io/#localbusiness",
@@ -85,25 +91,143 @@
       "sameAs": [
         "https://www.instagram.com/fusso.machiya/",
         "https://www.facebook.com/fusso.machiya"
-      ]
+      ],
+      "email": "machiya-co@ark.ocn.ne.jp",
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "大阪府門真市"
+        },
+        {
+          "@type": "Country",
+          "name": "日本"
+        }
+      ],
+      "knowsAbout": [
+        "フッ素コーティング",
+        "フッ素加工",
+        "フッ素再加工",
+        "表面処理加工",
+        "粉体塗装"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "加工サービス",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "フッ素コーティング（新品加工）",
+              "description": "フライパン、食型、金型、食品機器、工業部品などへのフッ素コーティング加工。小ロット・試作品から量産まで対応。"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "フッ素再加工（塗り直し）",
+              "description": "剥がれて焦げ付きやすくなった製品の古いコーティングを取り除き、フッ素コーティングを焼き付け塗装し直す再加工。フライパン1個から対応。"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "粉体塗装",
+              "description": "金属製品への粉体塗装。"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "表面処理加工",
+              "description": "フッ素・セラミックス塗料の焼き付け塗装（静電塗装、液体塗装）による表面処理。"
+            }
+          }
+        ]
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://machiya-fusso.github.io/#faq",
       "inLanguage": "ja-JP",
       "mainEntity": [
-        {"@type": "Question", "name": "少量でも依頼できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。試作品や小ロットの加工にもできる限り対応いたします。"}},
-        {"@type": "Question", "name": "遠方からでも依頼できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。宅配便を利用した製品のお預かりにも対応しております。"}},
-        {"@type": "Question", "name": "見積りは無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。加工内容を確認したうえで、お見積りをご案内いたします。"}},
-        {"@type": "Question", "name": "古い製品の再加工はできますか？", "acceptedAnswer": {"@type": "Answer", "text": "製品の状態や材質などを確認したうえで対応いたします。まずはご相談ください。"}},
-        {"@type": "Question", "name": "剥がれたフッ素コーティングは塗り直せますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。古いコーティングを下地処理で取り除き、フッ素コーティングを再加工（塗り直し）することで、離型性や付着防止などの性能回復を目指します。製品の状態によって対応可否が異なりますので、まずはご相談ください。"}},
-        {"@type": "Question", "name": "フライパン1個だけでも再加工できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。フライパンなどの調理器具1個からでも、まずはご相談ください。試作品や小ロットの加工にもできる限り対応いたします。"}},
-        {"@type": "Question", "name": "直接持ち込みできますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。大阪府門真市の当社（〒571-0002 大阪府門真市岸和田2丁目21番3号）へ直接お持ち込みいただけます。受付時間は平日8:00～17:00です。対応可否を事前に確認するため、お持ち込み前にまずはお電話でご相談ください。"}},
-        {"@type": "Question", "name": "納期はどれくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "製品の状態・数量・加工工程によって異なります。独自の生産体制で、お客様のスケジュールに合わせた短納期対応に努めておりますので、お急ぎの場合もご相談ください。"}},
-        {"@type": "Question", "name": "再加工できない素材・製品はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "対応素材は鉄・アルミ・ステンレスなどの金属製品が中心です。素材や製品形状、使用環境によって対応できない場合もございます。加工できるかどうか分からない製品も、まずはお気軽にご相談ください。"}}
+        {
+          "@type": "Question",
+          "name": "少量でも依頼できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。試作品や小ロットの加工にもできる限り対応いたします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "遠方からでも依頼できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。宅配便を利用した製品のお預かりにも対応しております。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "見積りは無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。加工内容を確認したうえで、お見積りをご案内いたします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "古い製品の再加工はできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "製品の状態や材質などを確認したうえで対応いたします。まずはご相談ください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "剥がれたフッ素コーティングは塗り直せますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。古いコーティングを下地処理で取り除き、フッ素コーティングを再加工（塗り直し）することで、離型性や付着防止などの性能回復を目指します。製品の状態によって対応可否が異なりますので、まずはご相談ください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "フライパン1個だけでも再加工できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。フライパンなどの調理器具1個からでも、まずはご相談ください。試作品や小ロットの加工にもできる限り対応いたします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "直接持ち込みできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。大阪府門真市の当社（〒571-0002 大阪府門真市岸和田2丁目21番3号）へ直接お持ち込みいただけます。受付時間は平日8:00～17:00です。対応可否を事前に確認するため、お持ち込み前にまずはお電話でご相談ください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "納期はどれくらいかかりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "製品の状態・数量・加工工程によって異なります。独自の生産体制で、お客様のスケジュールに合わせた短納期対応に努めておりますので、お急ぎの場合もご相談ください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "再加工できない素材・製品はありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "対応素材は鉄・アルミ・ステンレスなどの金属製品が中心です。素材や製品形状、使用環境によって対応できない場合もございます。加工できるかどうか分からない製品も、まずはお気軽にご相談ください。"
+          }
+        }
       ]
     }
-
   ]
 }
 </script>
