@@ -1381,6 +1381,22 @@ footer {
     }
 }
 
+
+/* キーボード操作時のフォーカス表示 */
+:focus-visible {
+    outline: 3px solid var(--google-blue);
+    outline-offset: 2px;
+}
+
+/* 動きを減らす設定への配慮 */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
 </style>
 <!-- Clarity tracking code for https://machiya-fusso.github.io/ -->
 <script>
@@ -1436,7 +1452,7 @@ footer {
 
             </div>
 
-            <button class="menu-button" aria-label="メニュー">
+            <button class="menu-button" aria-label="メニュー" aria-expanded="false" aria-controls="mobile-nav">
                 <span class="material-symbols-outlined" style="margin:0;">menu</span>
             </button>
 
@@ -1444,7 +1460,7 @@ footer {
     </div>
 
 
-    <div class="mobile-nav">
+    <div class="mobile-nav" id="mobile-nav">
 
         <a href="#about">会社紹介</a>
         <a href="#saikako">再加工</a>
@@ -1544,7 +1560,7 @@ footer {
         <div class="about-content">
 
             <div class="about-image">
-                <img src="aa.jpg"
+                <img src="aa.jpg" width="679" height="895" fetchpriority="high"
                      alt="大阪府門真市の株式会社マチヤによるフッ素コーティング・フッ素再加工">
             </div>
 
@@ -1552,7 +1568,7 @@ footer {
             <div class="about-text">
 
                 <div class="about-header">
-                    <img src="kadomeister_logo.jpg" alt="門真市カドマイスター認定ロゴ" class="cert-logo">
+                    <img src="kadomeister_logo.jpg" width="200" height="204" alt="門真市カドマイスター認定ロゴ" class="cert-logo">
                     <h3>
                         カドマイスター認定企業。<br>
                         コーティング一筋36年の実績。
@@ -1736,7 +1752,7 @@ footer {
             <div class="card works-card">
 
                 <div class="works-img">
-                    <img loading="lazy" src="pan.jpg" alt="パン食型へのフッ素樹脂コーティング再加工">
+                    <img loading="lazy" src="pan.jpg" width="1171" height="912" alt="パン食型へのフッ素樹脂コーティング再加工">
                 </div>
 
                 <div class="works-card-body">
@@ -1756,7 +1772,7 @@ footer {
             <div class="card works-card">
 
                 <div class="works-img">
-                    <img loading="lazy" src="kata.jpg" alt="金型へのフッ素樹脂コーティング加工">
+                    <img loading="lazy" src="kata.jpg" width="2592" height="1944" alt="金型へのフッ素樹脂コーティング加工">
                 </div>
 
                 <div class="works-card-body">
@@ -1776,7 +1792,7 @@ footer {
             <div class="card works-card">
 
                 <div class="works-img">
-                    <img loading="lazy" src="tai.jpg" alt="たい焼き機へのフッ素樹脂コーティング再加工">
+                    <img loading="lazy" src="tai.jpg" width="206" height="206" alt="たい焼き機へのフッ素樹脂コーティング再加工">
                 </div>
 
                 <div class="works-card-body">
@@ -1796,7 +1812,7 @@ footer {
             <div class="card works-card">
 
                 <div class="works-img">
-                    <img loading="lazy" src="fra.jpg" alt="フライパンへのフッ素コーティング塗り直し・再加工">
+                    <img loading="lazy" src="fra.jpg" width="206" height="206" alt="フライパンへのフッ素コーティング塗り直し・再加工">
                 </div>
 
                 <div class="works-card-body">
@@ -1816,7 +1832,7 @@ footer {
             <div class="card works-card">
 
                 <div class="works-img">
-                    <img loading="lazy" src="tamago.jpg" alt="玉子焼き機へのフッ素コーティング再加工">
+                    <img loading="lazy" src="tamago.jpg" width="206" height="206" alt="玉子焼き機へのフッ素コーティング再加工">
                 </div>
 
                 <div class="works-card-body">
@@ -1836,7 +1852,7 @@ footer {
             <div class="card works-card">
 
                 <div class="works-img">
-                    <img loading="lazy" src="suihangama.jpg" alt="業務用炊飯釜へのフッ素コーティング加工">
+                    <img loading="lazy" src="suihangama.jpg" width="206" height="206" alt="業務用炊飯釜へのフッ素コーティング加工">
                 </div>
 
                 <div class="works-card-body">
@@ -1856,7 +1872,7 @@ footer {
             <div class="card works-card">
 
                 <div class="works-img">
-                    <img loading="lazy" src="teppan.jpg" alt="鉄板へのフッ素コーティング加工">
+                    <img loading="lazy" src="teppan.jpg" width="2592" height="1944" alt="鉄板へのフッ素コーティング加工">
                 </div>
 
                 <div class="works-card-body">
@@ -1892,7 +1908,7 @@ footer {
                 <h2>マチヤの販売商品</h2>
             </div>
             <h3 style="margin:0;text-align:center;">オーブン天板（新品）</h3>
-            <img loading="lazy" src="tenban.jpg" alt="フッ素コーティング済みオーブン天板 フラット型と波型" style="display:block;width:100%;max-width:720px;height:auto;border-radius:12px;margin:16px auto;">
+            <img loading="lazy" src="tenban.jpg" width="1920" height="1440" alt="フッ素コーティング済みオーブン天板 フラット型と波型" style="display:block;width:100%;max-width:720px;height:auto;border-radius:12px;margin:16px auto;">
             <p style="text-align:center;margin:-8px 0 20px;color:var(--text-secondary);font-size:14px;">左：フラット型　右：波型</p>
             <p style="max-width:820px;margin:0 auto 24px;text-align:center;">
                 657×456×25mmのオーブン天板にフッ素コーティングを施した新品を販売しております。
@@ -2156,7 +2172,7 @@ footer {
             <div class="equipment-card">
 
                 <div class="equipment-img">
-                    <img loading="lazy" src="ro1.jpg" alt="フッ素コーティング用焼付炉">
+                    <img loading="lazy" src="ro1.jpg" width="1600" height="1200" alt="フッ素コーティング用焼付炉">
                 </div>
 
                 <div class="equipment-card-body">
@@ -2169,7 +2185,7 @@ footer {
             <div class="equipment-card">
 
                 <div class="equipment-img">
-                    <img loading="lazy" src="ro2.jpg" alt="フッ素コーティング用乾燥炉">
+                    <img loading="lazy" src="ro2.jpg" width="1600" height="1200" alt="フッ素コーティング用乾燥炉">
                 </div>
 
                 <div class="equipment-card-body">
@@ -2592,6 +2608,8 @@ menuButton.addEventListener("click", function() {
 
     const isActive = mobileNav.classList.toggle("active");
 
+    menuButton.setAttribute("aria-expanded", isActive ? "true" : "false");
+
     menuIcon.textContent = isActive ? "close" : "menu";
 
 });
@@ -2602,6 +2620,8 @@ document.querySelectorAll(".mobile-nav a").forEach(function(link) {
     link.addEventListener("click", function() {
 
         mobileNav.classList.remove("active");
+
+        menuButton.setAttribute("aria-expanded", "false");
 
         menuIcon.textContent = "menu";
 
